@@ -1,0 +1,59 @@
+:root {
+    --bg: #fcfcfc;
+    --text: #1a1a1a;
+    --accent: #2c3e50;
+    --border: #e0e0e0;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.auth-card {
+    width: 350px;
+    padding: 2.5rem;
+    border: 1px solid var(--border);
+    background: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+h2 { font-weight: 300; letter-spacing: -1px; margin-bottom: 2rem; }
+
+input {
+    width: 100%;
+    padding: 12px 0;
+    margin-bottom: 1.5rem;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus { border-bottom-color: var(--accent); }
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+button:hover { opacity: 0.9; }
+
+.switch-link {
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #666;
+}
